@@ -1,1362 +1,171 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Sean P. Kudrna | Elite Software Engineer</title>
-  <meta charset="UTF-8">
+  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Sean P. Kudrna - Elite Software Engineer crafting innovative solutions with cutting-edge technology">
-  
-  <!-- Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700;800&family=Fira+Code:wght@300;400;500&display=swap" rel="stylesheet">
-  
-  <!-- Icons -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
-  
-  <!-- Animations -->
-  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-  
-  <!-- Custom Styles -->
+  <meta name="theme-color" content="#101416">
+  <title>Sean P. Kudrna | Software Engineer</title>
+  <meta name="description" content="Sean Kudrna is a senior software applications engineer in the Chicago area working on cloud infrastructure, connected devices, and the applications people use to operate them.">
+  <link rel="canonical" href="https://seankudrna.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Sean P. Kudrna | Software Engineer">
+  <meta property="og:description" content="Cloud infrastructure, connected devices, and the software in between.">
+  <meta property="og:url" content="https://seankudrna.com/">
+  <meta property="og:image" content="https://seankudrna.com/images/Sean.jpg">
+  <link rel="icon" href="images/SPKLogo.png" type="image/png">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <!-- Loading Screen -->
-  <div class="loading-screen" id="loadingScreen">
-    <div class="loading-content">
-      <div class="terminal-window">
-        <div class="terminal-header">
-          <div class="terminal-controls">
-            <span class="control red"></span>
-            <span class="control yellow"></span>
-            <span class="control green"></span>
-          </div>
-          <div class="terminal-title">sean@portfolio:~$</div>
-          <div class="terminal-actions">
-            <i class="fas fa-minus"></i>
-            <i class="fas fa-square"></i>
-            <i class="fas fa-times"></i>
-          </div>
-        </div>
-        <div class="terminal-body">
-          <!-- ASCII Art Header -->
-          <div class="ascii-header">
-            <div class="ascii-line">╔══════════════════════════════════════╗</div>
-            <div class="ascii-line">║    🚀 SEAN KUDRNA PORTFOLIO v2.0    ║</div>
-            <div class="ascii-line">║         Elite Software Engineer       ║</div>
-            <div class="ascii-line">╚══════════════════════════════════════╝</div>
-          </div>
-          
-          <div class="terminal-line">
-            <span class="prompt">sean@portfolio:~$</span>
-            <span class="command">node portfolio.js --verbose</span>
-          </div>
-          
-          <div class="system-info">
-            <div class="info-line">
-              <span class="label">System:</span>
-              <span class="value">Portfolio Engine v2.0.1</span>
-            </div>
-            <div class="info-line">
-              <span class="label">Node:</span>
-              <span class="value">v18.17.0</span>
-            </div>
-            <div class="info-line">
-              <span class="label">Location:</span>
-              <span class="value">Chicago, IL 🌆</span>
-            </div>
-          </div>
-          
-          <div class="code-output">
-            <div class="code-line">
-              <span class="line-prefix">></span>
-              <span class="keyword">const</span> 
-              <span class="variable">developer</span> 
-              <span class="operator">=</span> 
-              <span class="keyword">new</span> 
-              <span class="class-name">Sean</span><span class="punctuation">();</span>
-            </div>
-            
-            <div class="code-line">
-              <span class="line-prefix">></span>
-              <span class="variable">developer</span><span class="punctuation">.</span><span class="method">initialize</span><span class="punctuation">({</span>
-            </div>
-            
-            <div class="code-line">
-              <span class="line-prefix">  </span>
-              <span class="property">experience</span><span class="punctuation">:</span> <span class="string">'3 years'</span><span class="punctuation">,</span>
-            </div>
-            
-            <div class="code-line">
-              <span class="line-prefix">  </span>
-              <span class="property">passion</span><span class="punctuation">:</span> <span class="string">'Infinite'</span><span class="punctuation">,</span>
-            </div>
-            
-            <div class="code-line">
-              <span class="line-prefix">></span>
-              <span class="punctuation">});</span>
-            </div>
-            
-            <div class="code-line">
-              <span class="line-prefix">></span>
-              <span class="variable">developer</span><span class="punctuation">.</span><span class="method">loadSkills</span><span class="punctuation">([</span>
-            </div>
-            
-            <div class="code-line">
-              <span class="line-prefix">  </span>
-              <span class="string">'React Native'</span><span class="punctuation">,</span> 
-              <span class="string">'IoT'</span><span class="punctuation">,</span> 
-              <span class="string">'C++'</span><span class="punctuation">,</span> 
-              <span class="string">'AWS'</span><span class="punctuation">,</span>
-            </div>
-            
-            <div class="code-line">
-              <span class="line-prefix">  </span>
-              <span class="string">'JavaScript'</span><span class="punctuation">,</span> 
-              <span class="string">'Python'</span><span class="punctuation">,</span> 
-              <span class="string">'Innovation'</span>
-            </div>
-            
-            <div class="code-line">
-              <span class="line-prefix">></span>
-              <span class="punctuation">]);</span>
-            </div>
-            
-            <div class="code-line">
-              <span class="line-prefix">></span>
-              <span class="variable">developer</span><span class="punctuation">.</span><span class="method">setLocation</span><span class="punctuation">(</span><span class="string">'Chicago, IL'</span><span class="punctuation">);</span>
-            </div>
-            
-            <div class="code-line">
-              <span class="line-prefix">></span>
-              <span class="variable">developer</span><span class="punctuation">.</span><span class="method">enableAwesomeMode</span><span class="punctuation">();</span>
-            </div>
-            
-            <div class="code-line log-line">
-              <span class="line-prefix">ℹ</span>
-              <span class="log-info">Compiling portfolio assets...</span>
-            </div>
-            
-            <div class="code-line log-line">
-              <span class="line-prefix">⚡</span>
-              <span class="log-info">Optimizing user experience...</span>
-            </div>
-            
-            <div class="code-line log-line">
-              <span class="line-prefix">🔥</span>
-              <span class="log-info">Initializing awesome mode...</span>
-            </div>
-            
-            <div class="code-line success-line">
-              <span class="line-prefix">✅</span>
-              <span class="success">Portfolio compiled successfully!</span>
-            </div>
-          </div>
-          
-          <div class="progress-section">
-            <div class="progress-label">
-              <span class="loading-text">
-                <i class="fas fa-rocket"></i>
-                Launching portfolio
-              </span>
-              <span class="loading-dots">
-                <span class="dot"></span>
-                <span class="dot"></span>
-                <span class="dot"></span>
-              </span>
-            </div>
-            <div class="progress-bar">
-              <div class="progress-fill"></div>
-              <div class="progress-percentage">0%</div>
-            </div>
-            <div class="progress-stats">
-              <span class="stat">Files: <span class="stat-value" id="fileCount">0</span>/47</span>
-              <span class="stat">Speed: <span class="stat-value" id="loadSpeed">0</span> MB/s</span>
-            </div>
-          </div>
-          
-          <div class="cursor-line">
-            <span class="prompt">sean@portfolio:~$</span>
-            <span class="cursor-blink">_</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- Cursor Follower -->
-  <div class="cursor-follower" id="cursorFollower"></div>
-
-  <!-- Background Effects -->
-  <div class="background-effects">
-    <div class="floating-shapes"></div>
-    <canvas id="particleCanvas"></canvas>
-  </div>
-
-  <!-- Header / Navigation -->
-  <header class="header" id="header">
-    <div class="container">
-      <nav class="navbar">
-        <a href="#" class="logo" data-aos="fade-right">
-          <div class="logo-icon">
-          <img src="images/SPKLogo.png" alt="Sean Kudrna Logo">
-          </div>
-          <div class="logo-text">
-            <span class="logo-name">
-              <span class="logo-name-full">Sean Kudrna</span>
-              <span class="logo-name-short">Sean</span>
-            </span>
-            <span class="logo-title">
-              <span class="logo-title-full">Software Engineer</span>
-              <span class="logo-title-short">SWE</span>
-            </span>
-          </div>
-        </a>
-        
-        <ul class="nav-links" id="navLinks">
-          <li><a href="#home" data-section="home">Home</a></li>
-          <li><a href="#about" data-section="about">About</a></li>
-          <li><a href="#skills" data-section="skills">Skills</a></li>
-          <li><a href="#portfolio" data-section="portfolio">Portfolio</a></li>
-          <li><a href="#experience" data-section="experience">Experience</a></li>
-          <li><a href="#contact" data-section="contact">Contact</a></li>
-        </ul>
-        
-        <div class="nav-actions">
-          <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
-            <i class="fas fa-moon"></i>
-            <i class="fas fa-sun"></i>
-          </button>
-          <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
-            <span></span>
-            <span></span>
-            <span></span>
-        </button>
-      </div>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="header" id="home">
+    <div class="wrap navigation">
+      <a class="identity" href="#home"><span class="mark" aria-hidden="true">SK<span>.</span></span> Sean Kudrna</a>
+      <nav aria-label="Primary navigation">
+        <a href="#portfolio">Work</a>
+        <a href="#experience">Experience</a>
+        <a href="#about">About</a>
       </nav>
+      <a class="nav-contact" href="#contact">Contact <span class="arrow arrow-out" aria-hidden="true"></span></a>
     </div>
   </header>
 
-  <!-- Hero Section -->
-  <section class="hero" id="home">
-    <div class="hero-background">
-      <div class="hero-grid"></div>
-    </div>
-    <div class="container">
-      <div class="hero-content">
-        <div class="hero-text" data-aos="fade-up" data-aos-delay="300">
-          <div class="hero-greeting">
-            <span class="typing-text">Hello, I'm</span>
-          </div>
-          <h1 class="hero-name">
-            <span class="name-highlight">Sean P. Kudrna</span>
-        </h1>
-          <div class="hero-title-container">
-            <h2 class="hero-title">
-              I craft <span class="rotating-text" data-words="innovative solutions,elegant interfaces,scalable applications,digital experiences"></span>
-        </h2>
-          </div>
-          <p class="hero-description">
-            Passionate software engineer with expertise in full-stack development, 
-            mobile applications, and cutting-edge technologies. I transform ideas 
-            into powerful digital solutions.
-          </p>
-          <div class="hero-actions">
-            <a href="#portfolio" class="btn btn-primary">
-              <span>View My Work</span>
-              <i class="fas fa-arrow-right"></i>
-            </a>
-            <a href="#contact" class="btn btn-secondary">
-              <span>Let's Talk</span>
-              <i class="fas fa-comments"></i>
-            </a>
-          </div>
-          <div class="hero-stats">
-            <div class="stat-item" data-aos="fade-up" data-aos-delay="600">
-              <span class="stat-number" data-count="6">0</span>
-              <span class="stat-label">Companies & Organizations</span>
-            </div>
-            <div class="stat-item" data-aos="fade-up" data-aos-delay="700">
-              <span class="stat-number" data-count="5">0</span>
-              <span class="stat-label">Industry Sectors</span>
-            </div>
-            <div class="stat-item" data-aos="fade-up" data-aos-delay="800">
-              <span class="stat-number" data-count="8">0</span>
-              <span class="stat-label">Core Technologies</span>
-            </div>
+  <main id="main" tabindex="-1">
+    <section class="hero" aria-labelledby="intro">
+      <div class="wrap hero-layout">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="signal"></span> Personal portfolio <span class="eyebrow-divider">/</span> Chicago area</p>
+          <h1 id="intro">Sean Kudrna<span>.</span></h1>
+          <p class="hero-line">I build software for<br class="desktop-break"> <em>connected systems.</em></p>
+          <p class="intro">I’m a senior software applications engineer at Control Solutions. My work spans cloud infrastructure, device telemetry, and the applications people use to understand and operate their hardware.</p>
+          <div class="actions">
+            <a class="button button-primary" href="#portfolio">Explore my work <span class="arrow arrow-down" aria-hidden="true"></span></a>
+            <a class="button button-outline" href="images/Resume.pdf">Résumé <span class="arrow arrow-out" aria-hidden="true"></span></a>
           </div>
         </div>
-        <div class="hero-visual" data-aos="fade-left" data-aos-delay="400">
-          <div class="code-window">
-            <div class="window-header">
-              <div class="window-controls">
-                <span class="control red"></span>
-                <span class="control yellow"></span>
-                <span class="control green"></span>
-              </div>
-              <div class="window-title">portfolio.js</div>
-            </div>
-            <div class="window-content">
-              <div class="code-line">
-                <span class="line-number">1</span>
-                <span class="code-text">
-                  <span class="keyword">class</span> 
-                  <span class="class-name">SoftwareEngineer</span> 
-                  <span class="punctuation">{</span>
-                </span>
-              </div>
-              <div class="code-line">
-                <span class="line-number">2</span>
-                <span class="code-text">
-                  <span class="indent">  </span>
-                  <span class="keyword">constructor</span>
-                  <span class="punctuation">() {</span>
-                </span>
-              </div>
-              <div class="code-line">
-                <span class="line-number">3</span>
-                <span class="code-text">
-                  <span class="indent">    </span>
-                  <span class="keyword">this</span>
-                  <span class="punctuation">.</span>
-                  <span class="property">name</span>
-                  <span class="operator"> = </span>
-                  <span class="string">'Sean Kudrna'</span>
-                  <span class="punctuation">;</span>
-                </span>
-              </div>
-              <div class="code-line">
-                <span class="line-number">4</span>
-                <span class="code-text">
-                  <span class="indent">    </span>
-                  <span class="keyword">this</span>
-                  <span class="punctuation">.</span>
-                  <span class="property">skills</span>
-                  <span class="operator"> = </span>
-                  <span class="punctuation">[</span>
-                </span>
-              </div>
-              <div class="code-line">
-                <span class="line-number">5</span>
-                <span class="code-text">
-                  <span class="indent">      </span>
-                  <span class="string">'React Native'</span>
-                  <span class="punctuation">, </span>
-                  <span class="string">'IoT'</span>
-                  <span class="punctuation">, </span>
-                  <span class="string">'AWS'</span>
-                  <span class="punctuation">,</span>
-                </span>
-              </div>
-              <div class="code-line">
-                <span class="line-number">6</span>
-                <span class="code-text">
-                  <span class="indent">      </span>
-                  <span class="string">'Embedded Systems'</span>
-                  <span class="punctuation">, </span>
-                  <span class="string">'C++'</span>
-                  <span class="punctuation">,</span>
-                </span>
-              </div>
-              <div class="code-line">
-                <span class="line-number">7</span>
-                <span class="code-text">
-                  <span class="indent">      </span>
-                  <span class="string">'JavaScript'</span>
-                  <span class="punctuation">, </span>
-                  <span class="string">'Python'</span>
-                  <span class="punctuation">, </span>
-                  <span class="string">'PHP'</span>
-                </span>
-              </div>
-              <div class="code-line">
-                <span class="line-number">8</span>
-                <span class="code-text">
-                  <span class="indent">    </span>
-                  <span class="punctuation">];</span>
-                </span>
-              </div>
-              <div class="code-line">
-                <span class="line-number">9</span>
-                <span class="code-text">
-                  <span class="indent">    </span>
-                  <span class="keyword">this</span>
-                  <span class="punctuation">.</span>
-                  <span class="property">experience</span>
-                  <span class="operator"> = </span>
-                  <span class="string">'Full-Stack + IoT'</span>
-                  <span class="punctuation">;</span>
-                </span>
-              </div>
-              <div class="code-line">
-                <span class="line-number">10</span>
-                <span class="code-text">
-                  <span class="indent">  </span>
-                  <span class="punctuation">}</span>
-                </span>
-              </div>
-              <div class="code-line">
-                <span class="line-number">11</span>
-                <span class="code-text">
-                  <span class="punctuation">}</span>
-                </span>
-              </div>
-            </div>
+        <figure class="portrait">
+          <div class="portrait-top"><span>PROFILE / 01</span><span><i class="signal"></i> CHICAGO, IL</span></div>
+          <div class="portrait-image">
+            <img src="images/sean-portrait.webp" alt="Portrait of Sean Kudrna" width="720" height="959" fetchpriority="high">
           </div>
-        </div>
+          <figcaption><span>SEAN P. KUDRNA</span><span>SOFTWARE ENGINEER</span></figcaption>
+        </figure>
       </div>
-    </div>
-    <div class="hero-scroll-indicator">
-      <div class="scroll-mouse">
-        <div class="scroll-wheel"></div>
-      </div>
-      <span>Scroll to explore</span>
-    </div>
-  </section>
+      <div class="wrap hero-footer"><span>DEVICE → CLOUD → APPLICATION</span><span aria-hidden="true">01 / INDEX</span></div>
+    </section>
 
-  <!-- About Section -->
-  <section class="section about" id="about">
-    <div class="container">
-      <div class="section-header" data-aos="fade-down">
-        <span class="section-number">01</span>
-        <h2>About Me</h2>
-        <p>Passionate about creating exceptional digital experiences</p>
+    <section class="section wrap" id="portfolio" aria-labelledby="work-title">
+      <div class="section-intro">
+        <p class="eyebrow"><span>01</span> / Selected work</p>
+        <h2 id="work-title">What I’ve <em>built.</em></h2>
+        <p>Public projects in developer tooling, film discovery, and mobile software.</p>
       </div>
-      
+      <div class="project-grid">
+        <article class="project project-featured">
+          <div class="project-visual tooling" aria-hidden="true">
+            <span class="visual-label">DEV / WORKFLOW</span>
+            <div class="tool-window">
+              <div class="tool-header"><span>pstack</span><span>●</span></div>
+              <div class="tool-step"><b>01</b><span>Understand the problem</span></div>
+              <div class="tool-step"><b>02</b><span>Design and build</span></div>
+              <div class="tool-step"><b>03</b><span>Verify the result</span></div>
+            </div>
+          </div>
+          <div class="project-content">
+            <p class="eyebrow">01 / Open source</p>
+            <h3><a href="https://github.com/HellowLab/Pstack">Pstack <span class="arrow arrow-out" aria-hidden="true"></span></a></h3>
+            <p>An independently maintained adaptation of Lauren Tan’s Pstack, bringing its engineering workflows to ChatGPT and Codex.</p>
+            <ul class="tags" aria-label="Project topics"><li>Developer tooling</li><li>AI workflows</li></ul>
+          </div>
+        </article>
+        <article class="project">
+          <div class="project-visual vault" aria-hidden="true"><span class="visual-label">WEB / COLLECTIONS</span><div class="film-bars"><i></i><i></i><i></i></div></div>
+          <div class="project-content">
+            <p class="eyebrow">02 / Web application</p>
+            <h3><a href="https://github.com/SeanKudrna/FrameVault">FrameVault <span class="arrow arrow-out" aria-hidden="true"></span></a></h3>
+            <p>A web app for building, organizing, and sharing curated film collections.</p>
+            <ul class="tags" aria-label="Project technologies"><li>Next.js</li><li>Supabase</li></ul>
+          </div>
+        </article>
+        <article class="project">
+          <div class="project-visual dbl" aria-hidden="true"><span class="visual-label">MOBILE / DISCOVERY</span><div class="swipe-cards"><i></i><i></i><i></i></div></div>
+          <div class="project-content">
+            <p class="eyebrow">03 / Mobile application</p>
+            <h3><a href="https://github.com/HellowLab/DblFeature">DblFeature <span class="arrow arrow-out" aria-hidden="true"></span></a></h3>
+            <p>A cross-platform app that helps two people pick a movie together by swiping through options.</p>
+            <ul class="tags" aria-label="Project technologies"><li>React Native</li><li>Expo</li></ul>
+          </div>
+        </article>
+      </div>
+      <p class="section-tail"><a class="text-link" href="https://github.com/SeanKudrna?tab=repositories">More on GitHub <span class="arrow arrow-out" aria-hidden="true"></span></a></p>
+    </section>
+
+    <section class="career" id="experience" aria-labelledby="experience-title">
+      <div class="section wrap career-layout">
+        <div class="section-intro">
+          <p class="eyebrow"><span>02</span> / Experience</p>
+          <h2 id="experience-title">Where I’ve <em>worked.</em></h2>
+          <p>From debugging hardware to designing the systems and tools around it.</p>
+          <a class="text-link" href="images/Resume.pdf">View résumé <span class="arrow arrow-out" aria-hidden="true"></span></a>
+        </div>
+        <ol class="timeline">
+          <li>
+            <p class="timeline-date">2025 – Present</p>
+            <div><h3>Senior Software Applications Engineer</h3><p class="organization"><a href="https://www.controls.com/">Control Solutions LLC</a></p><p>Build AWS-backed IoT systems, browser-based fleet tools, and cross-platform diagnostic software for motion control hardware.</p></div>
+          </li>
+          <li>
+            <p class="timeline-date">2024 – 2025</p>
+            <div><h3>Software Engineer</h3><p class="organization">Control Solutions LLC</p><p>Built mobile and desktop diagnostics and worked on embedded device telemetry over MQTT.</p></div>
+          </li>
+          <li>
+            <p class="timeline-date">2024 – 2025</p>
+            <div><h3>Founder</h3><p class="organization"><a href="https://www.hellowlab.com/">HellowLab</a></p><p>Started an independent software practice spanning web, mobile, and cloud projects.</p></div>
+          </li>
+          <li>
+            <p class="timeline-date">2023</p>
+            <div><h3>Software Engineer Intern</h3><p class="organization">Inventus Power</p><p>Built desktop tools for live CAN decoding and helped develop a mobile app for battery analytics.</p></div>
+          </li>
+          <li>
+            <p class="timeline-date">Through 2023</p>
+            <div><h3>Technical Expert</h3><p class="organization">Apple</p><p>Diagnosed and repaired devices at the Genius Bar and mentored other technicians.</p></div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section wrap about" id="about" aria-labelledby="about-title">
+      <div class="section-intro">
+        <p class="eyebrow"><span>03</span> / About</p>
+        <h2 id="about-title">The software <em>in between.</em></h2>
+      </div>
       <div class="about-content">
-        <div class="about-text" data-aos="fade-right">
-          <div class="about-intro">
-            <h3>Creative Problem Solver & Tech Enthusiast</h3>
-            <p>
-              I'm a forward-thinking software engineer who thrives on turning complex challenges 
-              into elegant solutions. With a strong foundation in computer science and hands-on 
-              experience across multiple technologies, I specialize in creating robust, scalable 
-              applications that make a real impact.
-            </p>
-          </div>
-          
-          <div class="about-highlights">
-            <div class="highlight-item">
-              <div class="highlight-icon">
-                <i class="fas fa-rocket"></i>
-              </div>
-              <div class="highlight-content">
-                <h4>Innovation Driven</h4>
-                <p>Always exploring cutting-edge technologies and methodologies</p>
-              </div>
-            </div>
-            <div class="highlight-item">
-              <div class="highlight-icon">
-                <i class="fas fa-users"></i>
-              </div>
-              <div class="highlight-content">
-                <h4>Team Collaboration</h4>
-                <p>Excellent communication and teamwork in agile environments</p>
-              </div>
-            </div>
-            <div class="highlight-item">
-              <div class="highlight-icon">
-                <i class="fas fa-chart-line"></i>
-              </div>
-              <div class="highlight-content">
-                <h4>Results Focused</h4>
-                <p>Committed to delivering high-quality solutions on time</p>
-              </div>
-            </div>
-          </div>
-          
-          <div class="about-actions">
-            <a href="/images/Resume.pdf" download class="btn btn-outline">
-              <i class="fas fa-download"></i>
-              <span>Download Resume</span>
-            </a>
-          </div>
-        </div>
-        
-        <div class="about-visual" data-aos="fade-left">
-          <div class="profile-card">
-            <div class="profile-image">
-              <img src="images/Sean.jpg" alt="Sean Kudrna">
-              <div class="profile-overlay">
-                <div class="profile-status">
-                  <div class="status-dot"></div>
-                  <span>Available for new opportunities</span>
-                </div>
-              </div>
-            </div>
-            <div class="profile-info">
-              <h3>Sean P. Kudrna</h3>
-              <p>Software Engineer</p>
-              <div class="profile-social">
-                <a href="https://github.com/SeanKudrna" target="_blank" aria-label="GitHub">
-                  <i class="fab fa-github"></i>
-                </a>
-                <a href="https://linkedin.com/in/seankudrna" target="_blank" aria-label="LinkedIn">
-                  <i class="fab fa-linkedin"></i>
-                </a>
-                <a href="mailto:spkudrna@gmail.com" aria-label="Email">
-                  <i class="fas fa-envelope"></i>
-                </a>
-              </div>
-            </div>
-          </div>
+        <p>I graduated from the University of Illinois Chicago with a B.S. in Computer Science. I like projects where hardware, infrastructure, and interface decisions have to make sense together. The goal is usually simple: make it easier for someone to see what’s happening and decide what to do next.</p>
+        <div class="expertise" id="skills">
+          <h3>What I work with</h3>
+          <ul class="tags" aria-label="Engineering skills"><li>AWS</li><li>IoT &amp; telemetry</li><li>TypeScript</li><li>React Native</li><li>Desktop diagnostics</li></ul>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Skills Section -->
-  <section class="section skills" id="skills">
-    <div class="container">
-      <div class="section-header" data-aos="fade-down">
-        <span class="section-number">02</span>
-        <h2>Skills & Expertise</h2>
-        <p>Technologies I've mastered and tools I use daily</p>
-      </div>
-      
-      <div class="skills-content">
-        <!-- Skills Matrix -->
-        <div class="skills-matrix" data-aos="fade-up">
-          <div class="matrix-header">
-            <h3>Technical Expertise Matrix</h3>
-            <p>Proficiency across development domains</p>
-          </div>
-          
-          <div class="skills-hexagon-grid">
-            <!-- Core Technologies -->
-            <div class="skill-hexagon expert" data-aos="zoom-in" data-aos-delay="100">
-              <div class="hexagon-inner">
-                <div class="skill-icon">
-                  <i class="fab fa-js"></i>
-                </div>
-                <div class="skill-level">Expert</div>
-                <div class="skill-name">JavaScript</div>
-              </div>
-            </div>
-            
-            <div class="skill-hexagon expert" data-aos="zoom-in" data-aos-delay="150">
-              <div class="hexagon-inner">
-                <div class="skill-icon">
-                  <i class="fab fa-react"></i>
-                </div>
-                <div class="skill-level">Expert</div>
-                <div class="skill-name">React Native</div>
-              </div>
-            </div>
-            
-            <div class="skill-hexagon expert" data-aos="zoom-in" data-aos-delay="200">
-              <div class="hexagon-inner">
-                <div class="skill-icon">
-                  <i class="fas fa-microchip"></i>
-                </div>
-                <div class="skill-level">Expert</div>
-                <div class="skill-name">C++</div>
-              </div>
-            </div>
-            
-            <div class="skill-hexagon proficient" data-aos="zoom-in" data-aos-delay="250">
-              <div class="hexagon-inner">
-                <div class="skill-icon">
-                  <i class="fas fa-wifi"></i>
-                </div>
-                <div class="skill-level">Proficient</div>
-                <div class="skill-name">IoT Systems</div>
-              </div>
-            </div>
-            
-            <div class="skill-hexagon proficient" data-aos="zoom-in" data-aos-delay="300">
-              <div class="hexagon-inner">
-                <div class="skill-icon">
-                  <i class="fab fa-node-js"></i>
-                </div>
-                <div class="skill-level">Proficient</div>
-                <div class="skill-name">Node.js</div>
-              </div>
-            </div>
-            
-            <div class="skill-hexagon intermediate" data-aos="zoom-in" data-aos-delay="350">
-              <div class="hexagon-inner">
-                <div class="skill-icon">
-                  <i class="fab fa-aws"></i>
-                </div>
-                <div class="skill-level">Intermediate</div>
-                <div class="skill-name">AWS</div>
-              </div>
-            </div>
-            
-            <div class="skill-hexagon proficient" data-aos="zoom-in" data-aos-delay="400">
-              <div class="hexagon-inner">
-                <div class="skill-icon">
-                  <i class="fab fa-php"></i>
-                </div>
-                <div class="skill-level">Proficient</div>
-                <div class="skill-name">PHP</div>
-              </div>
-            </div>
-            
-            <div class="skill-hexagon intermediate" data-aos="zoom-in" data-aos-delay="450">
-              <div class="hexagon-inner">
-                <div class="skill-icon">
-                  <i class="fab fa-python"></i>
-                </div>
-                <div class="skill-level">Intermediate</div>
-                <div class="skill-name">Python</div>
-              </div>
-            </div>
-          </div>
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="section wrap contact-layout">
+        <div class="section-intro">
+          <p class="eyebrow"><span>04</span> / Contact</p>
+          <h2 id="contact-title">Let’s <em>talk.</em></h2>
+          <p>For engineering conversations, open-source work, or questions about a project, email me directly.</p>
         </div>
+        <div class="contact-links">
+          <a href="mailto:spkudrna@gmail.com">Email Sean <span class="arrow arrow-out" aria-hidden="true"></span></a>
+          <a href="https://www.linkedin.com/in/seankudrna/">LinkedIn <span class="arrow arrow-out" aria-hidden="true"></span></a>
+          <a href="https://github.com/SeanKudrna">GitHub <span class="arrow arrow-out" aria-hidden="true"></span></a>
+          <a href="https://www.hellowlab.com/">Visit HellowLab <span class="arrow arrow-out" aria-hidden="true"></span></a>
+        </div>
+      </div>
+    </section>
+  </main>
 
-        <!-- Domain Expertise -->
-        <div class="domain-expertise" data-aos="fade-up" data-aos-delay="500">
-          <h3>Domain Specializations</h3>
-          <div class="expertise-cards">
-            <div class="expertise-card embedded" data-aos="flip-left" data-aos-delay="600">
-              <div class="card-icon">
-                <i class="fas fa-microchip"></i>
-              </div>
-              <h4>Embedded Systems</h4>
-              <p>Firmware development for IoT devices with real-time data transmission via MQTT protocols</p>
-              <div class="expertise-tags">
-                <span>C++</span>
-                <span>MQTT</span>
-                <span>Real-time</span>
-              </div>
-            </div>
-            
-            <div class="expertise-card mobile" data-aos="flip-left" data-aos-delay="700">
-              <div class="card-icon">
-                <i class="fas fa-mobile-alt"></i>
-              </div>
-              <h4>Cross-Platform Mobile</h4>
-              <p>Native and hybrid mobile applications for iOS, Android, and desktop platforms</p>
-              <div class="expertise-tags">
-                <span>React Native</span>
-                <span>Ionic</span>
-                <span>Cordova</span>
-              </div>
-            </div>
-            
-            <div class="expertise-card data" data-aos="flip-left" data-aos-delay="800">
-              <div class="card-icon">
-                <i class="fas fa-chart-line"></i>
-              </div>
-              <h4>Data Visualization</h4>
-              <p>Real-time analytics dashboards and battery monitoring systems with large-scale databases</p>
-              <div class="expertise-tags">
-                <span>InfluxDB</span>
-                <span>CAN Protocol</span>
-                <span>Analytics</span>
-              </div>
-            </div>
-            
-            <div class="expertise-card cloud" data-aos="flip-left" data-aos-delay="900">
-              <div class="card-icon">
-                <i class="fas fa-cloud"></i>
-              </div>
-              <h4>Cloud Integration</h4>
-              <p>AWS IoT solutions and cloud-based data processing for connected device ecosystems</p>
-              <div class="expertise-tags">
-                <span>AWS IoT</span>
-                <span>Cloud APIs</span>
-                <span>Scalability</span>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Certifications -->
-        <div class="certifications" data-aos="fade-up" data-aos-delay="1000">
-          <h3>Professional Certifications</h3>
-          <div class="cert-grid">
-            <div class="cert-card">
-              <div class="cert-icon">
-                <i class="fab fa-aws"></i>
-              </div>
-              <div class="cert-info">
-                <h4>AWS Cloud Technical Essentials</h4>
-                <p>Amazon Web Services</p>
-              </div>
-            </div>
-            <div class="cert-card">
-              <div class="cert-icon">
-                <i class="fab fa-aws"></i>
-              </div>
-              <div class="cert-info">
-                <h4>Architecting Solutions on AWS</h4>
-                <p>Amazon Web Services</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Portfolio Section -->
-  <section class="section portfolio" id="portfolio">
-    <div class="container">
-      <div class="section-header" data-aos="fade-down">
-        <span class="section-number">03</span>
-        <h2>Portfolio</h2>
-        <p>Check out my GitHub repositories to see examples of my work and projects</p>
-      </div>
-      
-      <div class="portfolio-showcase" data-aos="fade-up">
-        <div class="portfolio-card featured-card">
-          <div class="portfolio-card-header">
-            <div class="portfolio-folder">
-              <i class="fab fa-github"></i>
-            </div>
-            <div class="portfolio-links">
-              <a href="https://github.com/SeanKudrna?tab=repositories" target="_blank" aria-label="GitHub Repositories"><i class="fas fa-external-link-alt"></i></a>
-            </div>
-          </div>
-          <h3 class="portfolio-title">GitHub Repositories</h3>
-          <p class="portfolio-description">
-            Browse my collection of projects, contributions, and code samples. My repositories showcase my technical skills and approach to software development across various technologies.
-          </p>
-          
-          <div class="portfolio-image">
-            <img src="images/GH.png" alt="GitHub Repositories Screenshot" class="rounded-image">
-          </div>
-          
-          <div class="d-flex justify-center mt-3">
-            <a href="https://github.com/SeanKudrna?tab=repositories" target="_blank" class="btn btn-primary">
-              <i class="fab fa-github"></i> View GitHub Projects
-            </a>
-          </div>
-        </div>
-      </div>
-      
-      <div class="text-center mt-4" data-aos="fade-up">
-        <p>Interested in collaborating or want to see more of my work? <a href="#contact" class="hover-underline">Contact me</a> for additional information.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- Experience Section -->
-  <section class="section experience" id="experience">
-    <div class="container">
-      <div class="section-header" data-aos="fade-down">
-        <span class="section-number">04</span>
-        <h2>Professional Journey</h2>
-        <p>My career path and professional achievements</p>
-      </div>
-      
-      <div class="experience-timeline">
-        <div class="timeline-line"></div>
-        
-        <div class="timeline-item" data-aos="fade-right" data-aos-delay="50">
-          <div class="timeline-marker">
-            <div class="marker-inner"></div>
-          </div>
-          <div class="timeline-content">
-            <div class="timeline-company">
-              <img src="images/controls.PNG" alt="Control Solutions LLC Logo" class="company-logo">
-              <div class="timeline-link">
-                <a href="https://www.controls.com/" target="_blank" class="company-link">
-                  <i class="fas fa-external-link-alt"></i>
-                </a>
-              </div>
-            </div>
-            <div class="timeline-date">September 2025 - Present</div>
-            <h3>Senior Software Applications Engineer</h3>
-            <h4>Control Solutions LLC</h4>
-            <p>Designing and developing cloud infrastructure for large-scale IoT projects alongside the web-based front-end applications that support them. Building cross-platform PC and mobile diagnostic applications for motion control systems developed by CSLLC. Balancing and managing concurrent projects across technologies like React Native, Ionic/Cordova, native Android development, and more.</p>
-            <div class="timeline-skills">
-              <span>Cloud Architecture</span>
-              <span>IoT</span>
-              <span>React Native</span>
-              <span>Ionic/Cordova</span>
-              <span>Android</span>
-            </div>
-          </div>
-        </div>
-        
-        <div class="timeline-item" data-aos="fade-right" data-aos-delay="100">
-          <div class="timeline-marker">
-            <div class="marker-inner"></div>
-          </div>
-          <div class="timeline-content">
-            <div class="timeline-company">
-              <img src="images/HellowLab.png" alt="HellowLab Logo" class="company-logo">
-            </div>
-            <div class="timeline-date">May 2024 - May 2025</div>
-            <h3>Founder</h3>
-            <h4>HellowLab</h4>
-            <p>Led the development and innovation of digital solutions at hellowlab.com, a dynamic startup focused on enhancing collaboration and efficiency for businesses. Oversaw projects leveraging web development, cloud computing, app development and AI.</p>
-            <div class="timeline-skills">
-              <span>Web Development</span>
-              <span>Cloud Computing</span>
-              <span>AI</span>
-              <span>App Development</span>
-            </div>
-          </div>
-        </div>
-        
-        <div class="timeline-item" data-aos="fade-left" data-aos-delay="200">
-          <div class="timeline-marker">
-            <div class="marker-inner"></div>
-          </div>
-          <div class="timeline-content">
-            <div class="timeline-company">
-              <img src="images/controls.PNG" alt="Control Solutions LLC Logo" class="company-logo">
-              <div class="timeline-link">
-                <a href="https://www.controls.com/" target="_blank" class="company-link">
-                  <i class="fas fa-external-link-alt"></i>
-                </a>
-              </div>
-            </div>
-            <div class="timeline-date">January 2024 - September 2025</div>
-            <h3>Software Engineer</h3>
-            <h4>Control Solutions LLC</h4>
-            <p>Designed and developed embedded firmware for IoT-enabled devices, ensuring seamless real-time data transmission to AWS via MQTT for optimized connectivity and real-time monitoring. Built and supported cross-platform PC and mobile diagnostic applications for motion control systems developed by CSLLC. Balanced and managed concurrent projects across technologies such as React Native, Ionic/Cordova, native Android development, and more.</p>
-            <div class="timeline-skills">
-              <span>IoT</span>
-              <span>AWS</span>
-              <span>MQTT</span>
-              <span>React Native</span>
-              <span>Embedded Systems</span>
-            </div>
-          </div>
-        </div>
-        
-        <div class="timeline-item" data-aos="fade-right" data-aos-delay="300">
-          <div class="timeline-marker">
-            <div class="marker-inner"></div>
-          </div>
-          <div class="timeline-content">
-            <div class="timeline-company">
-              <img src="images/IP.jpeg" alt="Inventus Power Logo" class="company-logo">
-              <div class="timeline-link">
-                <a href="https://inventuspower.com/" target="_blank" class="company-link">
-                  <i class="fas fa-external-link-alt"></i>
-                </a>
-              </div>
-            </div>
-            <div class="timeline-date">May 2023 - December 2023</div>
-            <h3>Software Engineer Intern</h3>
-            <h4>Inventus Power</h4>
-            <p>Developed cross-platform desktop application for real-time CAN message reception and decoding. Led development of mobile application for Light Electric Vehicle battery analytics and visualization using large-scale Influx database.</p>
-            <div class="timeline-skills">
-              <span>Desktop Apps</span>
-              <span>Mobile Apps</span>
-              <span>InfluxDB</span>
-              <span>CAN Protocol</span>
-              <span>Data Visualization</span>
-            </div>
-          </div>
-        </div>
-        
-        <div class="timeline-item" data-aos="fade-left" data-aos-delay="400">
-          <div class="timeline-marker">
-            <div class="marker-inner"></div>
-          </div>
-          <div class="timeline-content">
-            <div class="timeline-company">
-              <img src="images/Apple.PNG" alt="Apple Logo" class="company-logo">
-              <div class="timeline-link">
-                <a href="https://www.apple.com/" target="_blank" class="company-link">
-                  <i class="fas fa-external-link-alt"></i>
-                </a>
-              </div>
-            </div>
-            <div class="timeline-date">May 2022 - May 2023</div>
-            <h3>Technical Expert</h3>
-            <h4>Apple</h4>
-            <p>Progressed from entry-level Specialist to Technical Expert within 10 months. Top technician at Apple Lincoln Park, troubleshooting and repairing iOS devices, Apple TV, Apple Watch, and Beats products while mentoring other specialists.</p>
-            <div class="timeline-skills">
-              <span>iOS</span>
-              <span>Hardware Repair</span>
-              <span>Customer Service</span>
-              <span>Team Leadership</span>
-            </div>
-          </div>
-        </div>
-        
-        <div class="timeline-item" data-aos="fade-right" data-aos-delay="500">
-          <div class="timeline-marker">
-            <div class="marker-inner"></div>
-          </div>
-          <div class="timeline-content">
-            <div class="timeline-company">
-              <img src="images/uic.PNG" alt="University of Illinois Chicago Logo" class="company-logo">
-              <div class="timeline-link">
-                <a href="https://satech.uic.edu/" target="_blank" class="company-link">
-                  <i class="fas fa-external-link-alt"></i>
-                </a>
-              </div>
-            </div>
-            <div class="timeline-date">September 2020 - December 2020</div>
-            <h3>Web Developer</h3>
-            <h4>University of Illinois Chicago</h4>
-            <p>Assessed and managed issue tickets through Jira Cloud. Developed, tested, and deployed new web-based applications and databases. Implemented changes to existing web-based applications and databases, working primarily with C# and Node.JS for back-end development and web APIs.</p>
-            <div class="timeline-skills">
-              <span>C#</span>
-              <span>Node.js</span>
-              <span>Web APIs</span>
-              <span>Jira</span>
-            </div>
-          </div>
-        </div>
-        
-        <div class="timeline-item" data-aos="fade-left" data-aos-delay="600">
-          <div class="timeline-marker">
-            <div class="marker-inner"></div>
-          </div>
-          <div class="timeline-content">
-            <div class="timeline-company">
-              <img src="images/Stuudeo.PNG" alt="Stuudeo Logo" class="company-logo">
-              <div class="timeline-link">
-                <a href="https://stuudeo.com/" target="_blank" class="company-link">
-                  <i class="fas fa-external-link-alt"></i>
-                </a>
-              </div>
-            </div>
-            <div class="timeline-date">March 2020 - August 2020</div>
-            <h3>Lead Backend Developer</h3>
-            <h4>Stuudeo</h4>
-            <p>Lead developer for backend website functionality and accompanying databases. Integrated APIs for image compression and data storage, working with PHP, SQL, and JavaScript for database algorithms.</p>
-            <div class="timeline-skills">
-              <span>PHP</span>
-              <span>SQL</span>
-              <span>JavaScript</span>
-              <span>API Integration</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Contact Section -->
-  <section class="section contact" id="contact">
-    <div class="container">
-      <div class="section-header" data-aos="fade-down">
-        <span class="section-number">05</span>
-        <h2>Let's Connect</h2>
-        <p>Ready to collaborate? I'd love to hear from you</p>
-      </div>
-      
-      <div class="contact-content">
-        <div class="contact-info" data-aos="fade-up">
-          <div class="contact-text">
-            <h3>Ready to start your next project?</h3>
-            <p>I'm always excited to work on innovative projects and collaborate with talented teams. Whether you have a specific project in mind or just want to discuss possibilities, I'd love to hear from you.</p>
-          </div>
-          
-          <div class="contact-methods">
-            <a href="mailto:spkudrna@gmail.com" class="contact-method">
-              <div class="method-icon">
-                <i class="fas fa-envelope"></i>
-          </div>
-              <div class="method-info">
-                <h4>Email</h4>
-                <p>spkudrna@gmail.com</p>
-        </div>
-            </a>
-            
-            <a href="https://linkedin.com/in/seankudrna" target="_blank" class="contact-method">
-              <div class="method-icon">
-                <i class="fab fa-linkedin"></i>
-          </div>
-              <div class="method-info">
-                <h4>LinkedIn</h4>
-                <p>Connect with me</p>
-          </div>
-            </a>
-            
-            <a href="https://github.com/SeanKudrna" target="_blank" class="contact-method">
-              <div class="method-icon">
-                <i class="fab fa-github"></i>
-        </div>
-              <div class="method-info">
-                <h4>GitHub</h4>
-                <p>Check out my code</p>
-          </div>
-            </a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Footer -->
-  <footer class="footer">
-    <div class="container">
-      <div class="footer-content">
-        <div class="footer-main">
-          <div class="footer-brand">
-            <div class="footer-logo">
-              <img src="images/SPKLogo.png" alt="Sean Kudrna Logo">
-              <span>Sean Kudrna</span>
-            </div>
-            <p>Crafting innovative digital solutions with passion and precision.</p>
-          </div>
-          
-          <div class="footer-links">
-            <div class="footer-section">
-              <h4>Quick Links</h4>
-              <ul>
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#portfolio">Portfolio</a></li>
-                <li><a href="#experience">Experience</a></li>
-              </ul>
-            </div>
-            
-            <div class="footer-section">
-              <h4>Connect</h4>
-              <ul>
-                <li><a href="mailto:spkudrna@gmail.com">Email</a></li>
-                <li><a href="https://linkedin.com/in/seankudrna" target="_blank">LinkedIn</a></li>
-                <li><a href="https://github.com/SeanKudrna" target="_blank">GitHub</a></li>
-              </ul>
-            </div>
-          </div>
-        </div>
-        
-        <div class="footer-bottom">
-          <div class="footer-social">
-            <a href="https://github.com/SeanKudrna" target="_blank" aria-label="GitHub">
-            <i class="fab fa-github"></i>
-          </a>
-            <a href="https://linkedin.com/in/seankudrna" target="_blank" aria-label="LinkedIn">
-              <i class="fab fa-linkedin"></i>
-            </a>
-            <a href="mailto:spkudrna@gmail.com" aria-label="Email">
-              <i class="fas fa-envelope"></i>
-            </a>
-          </div>
-          <p>&copy; 2024 Sean P. Kudrna. All rights reserved.</p>
-        </div>
-      </div>
-    </div>
+  <footer class="wrap footer">
+    <span>SEAN P. KUDRNA <span aria-hidden="true">/</span> PERSONAL PORTFOLIO</span>
+    <a href="#home">Back to top <span class="arrow arrow-up" aria-hidden="true"></span></a>
   </footer>
-
-  <!-- Scripts -->
-  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-  <script>
-    // Initialize AOS
-    AOS.init({
-      duration: 1000,
-      once: true,
-      offset: 100
-    });
-    
-    // Enhanced Loading Screen - Show for 4.5 seconds with dynamic progress
-    const loadingScreen = document.getElementById('loadingScreen');
-    const progressPercentage = document.querySelector('.progress-percentage');
-    const progressFill = document.querySelector('.progress-fill');
-    const fileCountElement = document.getElementById('fileCount');
-    const loadSpeed = document.getElementById('loadSpeed');
-    let loadingInterval;
-    let isSkipped = false;
-
-    // Click to skip functionality
-    loadingScreen.addEventListener('click', () => {
-      if (!isSkipped) {
-        isSkipped = true;
-        clearInterval(progressInterval);
-        clearInterval(loadingInterval);
-        hideLoadingScreen();
-      }
-    });
-
-    let fileCount = 0;
-    const maxFiles = 47;
-    let lastProgressTime = Date.now();
-    let lastProgress = 0;
-
-    function updateLoadingProgress() {
-      if (fileCountElement) {
-        fileCountElement.textContent = fileCount;
-      }
-    }
-
-    // Animate progress percentage and sync all indicators with realistic timing
-    let progress = 0;
-    const progressInterval = setInterval(() => {
-      if (!isSkipped) {
-        // Calculate progress increment with more realistic variable speed
-        const currentTime = Date.now();
-        const timeElapsed = currentTime - lastProgressTime;
-        
-        // Vary speed more realistically - sometimes faster, sometimes slower
-        let progressIncrement;
-        if (progress < 20) {
-          // Start fast
-          progressIncrement = Math.random() * 8 + 5; // 5-13%
-        } else if (progress < 70) {
-          // Middle phase - variable speed
-          progressIncrement = Math.random() * 6 + 2; // 2-8%  
-        } else if (progress < 95) {
-          // Slow down near end
-          progressIncrement = Math.random() * 3 + 1; // 1-4%
-        } else {
-          // Final stretch - very slow
-          progressIncrement = Math.random() * 1 + 0.5; // 0.5-1.5%
-        }
-        
-        progress += progressIncrement;
-        if (progress > 100) progress = 100;
-        
-        // Update progress percentage and fill
-        const roundedProgress = Math.floor(progress);
-        progressPercentage.textContent = roundedProgress + '%';
-        progressFill.style.width = progress + '%';
-        
-        // Sync file counter perfectly with progress 
-        if (progress >= 100) {
-          fileCount = maxFiles;
-        } else {
-          // Ensure file count matches progress proportionally
-          fileCount = Math.floor((progress / 100) * maxFiles);
-          // Don't allow 47 until we hit exactly 100%
-          if (fileCount >= maxFiles && progress < 100) {
-            fileCount = maxFiles - 1;
-          }
-        }
-        updateLoadingProgress();
-        
-        // Calculate realistic speed based on actual progress rate
-        const progressDelta = progress - lastProgress;
-        const timeDelta = timeElapsed / 1000; // Convert to seconds
-        
-        // Simulate MB/s based on actual progress rate and make it feel realistic
-        let speed;
-        if (timeDelta > 0 && progressDelta > 0) {
-          const progressRate = progressDelta / timeDelta; // Progress % per second
-          // Map progress rate to realistic speed range with some variance
-          const baseSpeed = Math.max(3, Math.min(25, progressRate * 1.2));
-          const variance = (Math.random() - 0.5) * 4; // ±2 MB/s variance
-          speed = Math.max(1, baseSpeed + variance).toFixed(1);
-        } else {
-          // Fallback for edge cases
-          speed = (Math.random() * 3 + 2).toFixed(1);
-        }
-        
-        loadSpeed.textContent = speed;
-        
-        // Update tracking variables
-        lastProgress = progress;
-        lastProgressTime = currentTime;
-        
-        if (progress >= 100) {
-          // Ensure perfect sync at completion
-          progressFill.style.width = '100%';
-          progressPercentage.textContent = '100%';
-          fileCount = maxFiles;
-          updateLoadingProgress();
-          clearInterval(progressInterval);
-        }
-      }
-    }, 180); // Slightly faster interval for smoother animation
-
-    // Hide loading screen function
-    function hideLoadingScreen() {
-      loadingScreen.style.opacity = '0';
-      loadingScreen.style.transform = 'scale(0.95)';
-      setTimeout(() => {
-        loadingScreen.style.display = 'none';
-      }, 500);
-    }
-
-    // Auto-hide after 6 seconds if not skipped
-    setTimeout(() => {
-      if (!isSkipped) {
-        isSkipped = true;
-        clearInterval(progressInterval);
-        hideLoadingScreen();
-      }
-    }, 6000); // 6 seconds total
-
-    // Advanced Cursor System
-    const cursorFollower = document.getElementById('cursorFollower');
-    
-    // Mouse movement tracking - exact positioning
-    document.addEventListener('mousemove', (e) => {
-      // Update cursor position immediately with no lag
-      cursorFollower.style.left = e.clientX + 'px';
-      cursorFollower.style.top = e.clientY + 'px';
-    });
-    
-    // Hover effects for interactive elements
-    const hoverElements = document.querySelectorAll('a, button, .btn, .contact-method, .profile-social a, .footer-social a, .portfolio-links a, .company-link, .theme-toggle, .hamburger, .logo');
-    
-    hoverElements.forEach(el => {
-      el.addEventListener('mouseenter', () => {
-        cursorFollower.classList.add('hover-state');
-      });
-      
-      el.addEventListener('mouseleave', () => {
-        cursorFollower.classList.remove('hover-state');
-      });
-    });
-    
-    // Click effects
-    document.addEventListener('mousedown', () => {
-      cursorFollower.classList.add('click-state');
-    });
-    
-    document.addEventListener('mouseup', () => {
-      cursorFollower.classList.remove('click-state');
-    });
-    
-    // Hide cursor on mobile
-    const isMobile = /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent);
-    if (isMobile) {
-      cursorFollower.style.display = 'none';
-    }
-
-    // Navigation
-    const header = document.getElementById('header');
-    const hamburger = document.getElementById('hamburger');
-    const navLinks = document.getElementById('navLinks');
-    
-    // Scroll header effect
-    window.addEventListener('scroll', () => {
-      if (window.scrollY > 100) {
-        header.classList.add('scrolled');
-      } else {
-        header.classList.remove('scrolled');
-      }
-    });
-    
-    // Mobile menu toggle
-    hamburger.addEventListener('click', () => {
-      hamburger.classList.toggle('active');
-      navLinks.classList.toggle('active');
-    });
-
-    // Theme toggle
-    const themeToggle = document.getElementById('themeToggle');
-    themeToggle.addEventListener('click', () => {
-      document.body.classList.toggle('light-theme');
-      themeToggle.classList.toggle('active');
-    });
-
-    // Typing effect for rotating text
-    const rotatingText = document.querySelector('.rotating-text');
-    if (rotatingText) {
-      const words = rotatingText.dataset.words.split(',');
-      let currentWord = 0;
-      
-      function typeWord() {
-        const word = words[currentWord];
-        rotatingText.textContent = '';
-        
-        for (let i = 0; i < word.length; i++) {
-          setTimeout(() => {
-            rotatingText.textContent += word[i];
-          }, i * 100);
-        }
-        
-        setTimeout(() => {
-          currentWord = (currentWord + 1) % words.length;
-          typeWord();
-        }, 3000);
-      }
-      
-      typeWord();
-    }
-
-    // Counter animation
-    const counters = document.querySelectorAll('[data-count]');
-    const animateCounter = (counter) => {
-      const target = parseInt(counter.dataset.count);
-      const duration = 2000;
-      const start = performance.now();
-      
-      const animate = (currentTime) => {
-        const elapsed = currentTime - start;
-        const progress = Math.min(elapsed / duration, 1);
-        const current = Math.floor(progress * target);
-        
-        counter.textContent = current;
-        
-        if (progress < 1) {
-          requestAnimationFrame(animate);
-        }
-      };
-      
-      requestAnimationFrame(animate);
-    };
-
-    // Intersection Observer for counters
-    const counterObserver = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          animateCounter(entry.target);
-          counterObserver.unobserve(entry.target);
-        }
-      });
-    });
-    
-    counters.forEach(counter => counterObserver.observe(counter));
-
-    // Particle animation
-    const canvas = document.getElementById('particleCanvas');
-    const ctx = canvas.getContext('2d');
-    
-    canvas.width = window.innerWidth;
-    canvas.height = window.innerHeight;
-    
-    const particles = [];
-    const particleCount = 50;
-    
-    for (let i = 0; i < particleCount; i++) {
-      particles.push({
-        x: Math.random() * canvas.width,
-        y: Math.random() * canvas.height,
-        vx: (Math.random() - 0.5) * 0.5,
-        vy: (Math.random() - 0.5) * 0.5,
-        size: Math.random() * 2 + 1,
-        opacity: Math.random() * 0.5 + 0.2
-      });
-    }
-    
-    function animateParticles() {
-      ctx.clearRect(0, 0, canvas.width, canvas.height);
-      
-      particles.forEach(particle => {
-        particle.x += particle.vx;
-        particle.y += particle.vy;
-        
-        if (particle.x < 0 || particle.x > canvas.width) particle.vx *= -1;
-        if (particle.y < 0 || particle.y > canvas.height) particle.vy *= -1;
-        
-        ctx.beginPath();
-        ctx.arc(particle.x, particle.y, particle.size, 0, Math.PI * 2);
-        ctx.fillStyle = `rgba(56, 189, 248, ${particle.opacity})`;
-        ctx.fill();
-      });
-      
-      requestAnimationFrame(animateParticles);
-    }
-    
-    animateParticles();
-    
-    // Resize canvas
-    window.addEventListener('resize', () => {
-      canvas.width = window.innerWidth;
-      canvas.height = window.innerHeight;
-    });
-
-    // Smooth scrolling for navigation links
-    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-      anchor.addEventListener('click', function (e) {
-        e.preventDefault();
-        const target = document.querySelector(this.getAttribute('href'));
-        if (target) {
-          target.scrollIntoView({
-            behavior: 'smooth',
-            block: 'start'
-          });
-        }
-      });
-    });
-  </script>
 </body>
 </html>
-  
